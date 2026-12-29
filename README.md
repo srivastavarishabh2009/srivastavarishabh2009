@@ -1,16 +1,17 @@
-## Hi there 👋
+### Rishabh Srivastava
 
-<!--
-**srivastavarishabh2009/srivastavarishabh2009** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year **B.Tech Computer Science and Engineering** student at **SRM Institute of Science and Technology (SRMIST)**. Focused on building strong programming fundamentals and problem-solving skills.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Current Focus
+- **Languages:** C, C++ (actively learning)
+- **Coursework & Practice:** Data Structures & Algorithms (DSA)
+- **Community:** Member, ACM SRM Student Chapter
+
+#### Featured Project
+- **[qr-code-generator](https://github.com/srivastavarishabh2009/qr-code-generator)** — An early web application prototype exploring QR generation, custom color palettes, and logo overlays.
+
+#### Connect
+- **LinkedIn:** [linkedin.com/in/rishabh-srivastava-159828390](https://www.linkedin.com/in/rishabh-srivastava-159828390/)
+- **Email:** srivastava.rishabh2009@gmail.com
